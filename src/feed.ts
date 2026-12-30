@@ -1,5 +1,5 @@
-import type { AwsConfig } from "@mailflare/plugin-sdk/aws";
-import { isPublicHttps, type MailHost } from "@mailflare/plugin-sdk/mail";
+import type { AwsConfig } from "@genius/workspace-plugin-sdk/aws";
+import { isPublicHttps, type MailHost } from "@genius/workspace-plugin-sdk/mail";
 import { requireAwsConfig } from "./config";
 import { setIdentityNotificationTopic } from "./ses";
 import { createTopic, listSubscriptions, setTopicPolicy, subscribeHttps } from "./sns";

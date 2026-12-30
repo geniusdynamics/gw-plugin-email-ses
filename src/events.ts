@@ -1,4 +1,4 @@
-import { mapSesNotification, type MailHost } from "@mailflare/plugin-sdk/mail";
+import { mapSesNotification, type MailHost } from "@genius/workspace-plugin-sdk/mail";
 import { getSesFeedState } from "./feed";
 import { safeEqual, type SnsEnvelope } from "./notification";
 import { verifySnsSignature } from "./sns-signature";

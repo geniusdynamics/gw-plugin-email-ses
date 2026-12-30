@@ -1,10 +1,10 @@
-import { AwsError } from "@mailflare/plugin-sdk/aws";
+import { AwsError } from "@genius/workspace-plugin-sdk/aws";
 import { isValidRegion, SES_RECEIVING_REGIONS } from "./config";
 import { describeActiveRuleSet, getSesAccount } from "./ses";
 import { listBuckets } from "./s3";
 import { listTopics } from "./sns";
 import { getCallerIdentity } from "./sts";
-import type { AwsCapabilityReport, AwsConfig } from "@mailflare/plugin-sdk/aws";
+import type { AwsCapabilityReport, AwsConfig } from "@genius/workspace-plugin-sdk/aws";
 
 async function probe(run: () => Promise<unknown>): Promise<boolean> {
 	try { await run(); return true; }

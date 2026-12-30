@@ -1,6 +1,6 @@
-import { awsQuery } from "@mailflare/plugin-sdk/aws";
-import { xmlBlocks, xmlTag } from "@mailflare/plugin-sdk/aws";
-import type { AwsConfig } from "@mailflare/plugin-sdk/aws";
+import { awsQuery } from "@genius/workspace-plugin-sdk/aws";
+import { xmlBlocks, xmlTag } from "@genius/workspace-plugin-sdk/aws";
+import type { AwsConfig } from "@genius/workspace-plugin-sdk/aws";
 
 const query = (config: AwsConfig, action: string, params: Record<string, string> = {}) =>
 	awsQuery(config, "sns", "2010-03-31", action, params);

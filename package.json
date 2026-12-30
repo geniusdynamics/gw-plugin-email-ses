@@ -23,7 +23,7 @@
 		"repository": "coworkinc/plugin-email-ses"
 	},
 	"dependencies": {
-		"@mailflare/plugin-sdk": "*",
+		"@genius/workspace-plugin-sdk": "*",
 		"zod": "^4.6.7"
 	},
 	"license": "MIT"

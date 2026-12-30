@@ -1,5 +1,5 @@
-import type { AwsConfig, AwsConfigStatus } from "@mailflare/plugin-sdk/aws";
-import type { MailHost } from "@mailflare/plugin-sdk/mail";
+import type { AwsConfig, AwsConfigStatus } from "@genius/workspace-plugin-sdk/aws";
+import type { MailHost } from "@genius/workspace-plugin-sdk/mail";
 
 /** Regions where SES can receive mail (SES inbound is not offered everywhere). */
 export const SES_RECEIVING_REGIONS = [

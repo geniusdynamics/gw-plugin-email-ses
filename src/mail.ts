@@ -1,5 +1,5 @@
-import type { AwsConfig } from "@mailflare/plugin-sdk/aws";
-import { defineMailConnector, type ConnectorDomain } from "@mailflare/plugin-sdk/mail";
+import type { AwsConfig } from "@genius/workspace-plugin-sdk/aws";
+import { defineMailConnector, type ConnectorDomain } from "@genius/workspace-plugin-sdk/mail";
 import { getAwsConfig, getAwsConfigStatus, requireAwsConfig } from "./config";
 import { processSesFeedback, type VerifySignature } from "./events";
 import { getSesFeedState } from "./feed";

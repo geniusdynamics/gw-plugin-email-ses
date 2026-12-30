@@ -1,5 +1,5 @@
-import type { SesSendingView } from "@mailflare/plugin-sdk/aws";
-import type { ConnectorDomain, MailHost } from "@mailflare/plugin-sdk/mail";
+import type { SesSendingView } from "@genius/workspace-plugin-sdk/aws";
+import type { ConnectorDomain, MailHost } from "@genius/workspace-plugin-sdk/mail";
 import { requireAwsConfig } from "./config";
 import { attachSesFeedToIdentity } from "./feed";
 import { createSesIdentity, deleteSesIdentity, getSesAccount, getSesIdentity } from "./ses";

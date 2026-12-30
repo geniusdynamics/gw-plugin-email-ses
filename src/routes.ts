@@ -1,5 +1,5 @@
-import { AwsError } from "@mailflare/plugin-sdk/aws";
-import { readRawBody, RequestBodyTooLargeError, type ConnectorRouteInput, type MailConnector, type MailHost } from "@mailflare/plugin-sdk/mail";
+import { AwsError } from "@genius/workspace-plugin-sdk/aws";
+import { readRawBody, RequestBodyTooLargeError, type ConnectorRouteInput, type MailConnector, type MailHost } from "@genius/workspace-plugin-sdk/mail";
 import { z } from "zod";
 import { clearAwsConfig, getAwsConfig, getAwsConfigStatus, saveAwsConfig } from "./config";
 import { MAX_EVENT_BYTES, processSesFeedback } from "./events";

@@ -1,4 +1,4 @@
-import type { MailHost } from "@mailflare/plugin-sdk/mail";
+import type { MailHost } from "@genius/workspace-plugin-sdk/mail";
 import { requireAwsConfig } from "./config";
 import { parseSesNotification, safeEqual, type SnsEnvelope } from "./notification";
 import { getSesReceivingState, SES_OBJECT_PREFIX } from "./receiving";

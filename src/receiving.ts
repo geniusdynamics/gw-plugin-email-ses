@@ -1,5 +1,5 @@
-import { AwsError, type SesReceivingState } from "@mailflare/plugin-sdk/aws";
-import { isInboundSmtpMx, isPublicHttps, type ConnectorDomain, type MailHost, type ReceivingStep, type SesReceivingView } from "@mailflare/plugin-sdk/mail";
+import { AwsError, type SesReceivingState } from "@genius/workspace-plugin-sdk/aws";
+import { isInboundSmtpMx, isPublicHttps, type ConnectorDomain, type MailHost, type ReceivingStep, type SesReceivingView } from "@genius/workspace-plugin-sdk/mail";
 import { requireAwsConfig, SES_RECEIVING_REGIONS } from "./config";
 import { activateRuleSet, createRuleSet, deleteReceiptRule, describeActiveRuleSet, describeReceiptRule, upsertReceiptRule } from "./ses";
 import { bucketExists, createBucket, putBucketPolicy, putExpiryLifecycle } from "./s3";

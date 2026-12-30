@@ -1,4 +1,4 @@
-import type { ProviderVerdicts } from "@mailflare/plugin-sdk/mail";
+import type { ProviderVerdicts } from "@genius/workspace-plugin-sdk/mail";
 
 export type SnsEnvelope = {
 	Type?: string;

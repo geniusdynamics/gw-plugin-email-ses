@@ -1,5 +1,5 @@
 import type { SnsEnvelope } from "./notification";
-import { SNS_MAX_AGE_MS } from "@mailflare/plugin-sdk/mail";
+import { SNS_MAX_AGE_MS } from "@genius/workspace-plugin-sdk/mail";
 
 const CERT_HOST = /^sns\.[a-z0-9-]+\.amazonaws\.com(?:\.cn)?$/;
 export { SNS_MAX_AGE_MS };

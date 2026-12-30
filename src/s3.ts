@@ -1,6 +1,6 @@
-import { awsRequest, AwsError } from "@mailflare/plugin-sdk/aws";
-import { sha256Hex } from "@mailflare/plugin-sdk/aws";
-import type { AwsConfig } from "@mailflare/plugin-sdk/aws";
+import { awsRequest, AwsError } from "@genius/workspace-plugin-sdk/aws";
+import { sha256Hex } from "@genius/workspace-plugin-sdk/aws";
+import type { AwsConfig } from "@genius/workspace-plugin-sdk/aws";
 
 const bucketHost = (config: AwsConfig, bucket: string) => `${bucket}.s3.${config.region}.amazonaws.com`;
 
